@@ -8,6 +8,8 @@ Elizabeth's website, built with her. Astro, hosted on GitHub Pages.
 - Added: an old-fashioned arcade cabinet with a 3-game selector (`src/components/ArcadeMachine.astro`, engine in `src/scripts/arcade.js`). Games: Catch the OJ, Match Up, Bunny Hop (`src/scripts/games/`). These replace the Heartlake Rush link. The three games are placeholders chosen by Claude; Elizabeth has not picked them yet.
 - Added (2026-11-17): a "More games" row under the arcade with links to Heartlake Rush (LEGO) and CrazyGames. Both open in a new tab and are outside sites, so ads and content on CrazyGames are not ours to control.
 - Added: GitHub Pages deploy workflow (`.github/workflows/deploy.yml`).
+- Added (2026-11-29): new hero photo (beach hug) and a red scooter photo on the wall; the Halloween photo moved to the wall. About-me text updated with Elizabeth's new wording.
+- Changed (2026-11-29): restyled to the "Arcade Night" look Elizabeth picked: dark neon theme, arcade cabinet moved to the top, jump menu (Play, Me, Photos). Colors are tokens in `src/layouts/Base.astro`.
 - Open: photo `alt` text on the wall is generic until Elizabeth says what each picture is.
 - Open: the old root `index.html` is superseded by `src/pages/index.astro` and can be deleted.
 - Open: in the repo's GitHub Settings, Pages, set Source to "GitHub Actions" before the first deploy.
